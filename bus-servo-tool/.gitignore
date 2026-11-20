@@ -1,0 +1,4 @@
+build/
+dist/
+backups/
+.pytest_tmp/

@@ -1,0 +1,61 @@
+Third-party software notices
+============================
+
+Bus Servo Tool itself is released under the MIT License (see LICENSE).
+
+The Windows program (BusServoTool.exe and the _internal folder) also
+contains the following software made by others. Each part keeps its own
+license. The full license texts are in the "licenses" folder.
+
+
+1. Python 3.11.1
+----------------
+Copyright (c) 2001-2022 Python Software Foundation. All Rights Reserved.
+License: Python Software Foundation License Version 2
+Full text: licenses/Python-LICENSE.txt
+
+Python is included without changes (python311.dll, the standard library
+in base_library.zip and the .pyd extension modules).
+
+The same file also covers software that the Windows build of Python
+includes, with their own licenses:
+- Microsoft Distributable Code (VCRUNTIME140.dll and code linked into
+  the .exe, .dll and .pyd files)
+- bzip2 (_bz2.pyd)
+- OpenSSL and the original SSLeay library (libcrypto-1_1.dll)
+- libffi (libffi-8.dll)
+- Tcl/Tk and Tix (tcl86t.dll, tk86t.dll, _tcl_data, _tk_data, tcl8)
+
+This product includes software developed by the OpenSSL Project for use
+in the OpenSSL Toolkit (http://www.openssl.org/).
+This product includes cryptographic software written by Eric Young
+(eay@cryptsoft.com).
+
+Other software incorporated in Python (for example the Mersenne Twister
+code, SipHash24, the strtod and dtoa code, zlib, cfuhash and libmpdec in
+_decimal.pyd) is listed, with its license terms, in
+licenses/Python-incorporated-software.txt, copied from the Python
+documentation: https://docs.python.org/3.11/license.html
+
+
+2. pySerial 3.5
+---------------
+Copyright (c) 2001-2020 Chris Liechti
+License: BSD-3-Clause
+Full text: licenses/pyserial-LICENSE.txt
+
+
+3. PyInstaller 6.22.3 (files embedded in the program)
+-----------------------------------------------------
+Copyright (c) 2010-2023, PyInstaller Development Team
+Copyright (c) 2005-2009, Giovanni Bajo
+Based on previous work under copyright (c) 2002 McMillan Enterprises, Inc.
+
+- Bootloader and related files: GNU General Public License version 2 or
+  later, with the "Bootloader Exception", which allows them to be
+  distributed in combination with other programs without restriction
+  coming from the use of those files.
+- Run-time hooks (pyi_rth_inspect, pyi_rth__tkinter): Apache License,
+  Version 2.0.
+
+Full text: licenses/PyInstaller-COPYING.txt

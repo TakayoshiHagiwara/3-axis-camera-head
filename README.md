@@ -23,6 +23,7 @@ A 3D-printed head that turns a ZED Mini stereo camera around three axes (yaw, pi
   - [Before the first run](#before-the-first-run)
   - [Move the head with the sliders](#move-the-head-with-the-sliders)
   - [Move the head with the headset](#move-the-head-with-the-headset)
+  - [Move the head from Python or Unity](#move-the-head-from-python-or-unity)
 - [Description](#description)
   - [Folders](#folders)
   - [Settings of the sample](#settings-of-the-sample)
@@ -42,6 +43,7 @@ A 3D-printed head that turns a ZED Mini stereo camera around three axes (yaw, pi
 - USB-C cable for the camera
 - Windows PC
 - For the sample: TouchDesigner (2025.33230), the ZED SDK, a Meta Quest headset and Meta Quest Link
+- For your own programs: Python 3.11 or later, or Unity
 
 # Installation
 
@@ -118,6 +120,15 @@ Use the **Head servo controller** panel (`/project1/head_servo`). First try it w
 
 Change **Input source** only while **Enable servo** is **Off**. The head moves to the new target as soon as the servos are enabled.
 
+## Move the head from Python or Unity
+
+You can also move the head from your own program, without TouchDesigner. See the README of each folder.
+
+| Program | README | Contents |
+|---|---|---|
+| Python | [`api/python`](api/python/README.md) | A package that reads the angles and moves the head |
+| Unity | [`api/unity`](api/unity/README.md) | Scripts that make the head follow an object or a headset |
+
 # Description
 
 ## Folders
@@ -127,6 +138,8 @@ Change **Input source** only while **Enable servo** is **Off**. The head moves t
 | [`3d-model`](3d-model/README.md) | STL files, screw list and assembly |
 | [`bus-servo-tool`](bus-servo-tool/README.md) | Windows program for setting up the servos |
 | `td` | TouchDesigner sample |
+| [`api/python`](api/python/README.md) | Python package |
+| [`api/unity`](api/unity/README.md) | Unity scripts |
 
 ## Settings of the sample
 
@@ -160,6 +173,7 @@ Changes to `servo_settings` take effect the next time the servos are enabled.
 # Versions
 
 - 1.0.0: Initial release
+- 1.1.0: Added the Python package and the Unity scripts
 
 # Author
 

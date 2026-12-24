@@ -23,6 +23,7 @@ ZED Mini ステレオカメラを3軸（ヨー・ピッチ・ロール）で動�
   - [最初に行うこと](#最初に行うこと)
   - [スライダーで動かす](#スライダーで動かす)
   - [ヘッドセットで動かす](#ヘッドセットで動かす)
+  - [Python や Unity から動かす](#python-や-unity-から動かす)
 - [Description](#description)
   - [フォルダの内容](#フォルダの内容)
   - [サンプルの設定](#サンプルの設定)
@@ -42,6 +43,7 @@ ZED Mini ステレオカメラを3軸（ヨー・ピッチ・ロール）で動�
 - カメラ用の USB-C ケーブル
 - Windows PC
 - サンプルを使う場合：TouchDesigner (2025.33230)、ZED SDK、Meta Quest、Meta Quest Link
+- 自分のプログラムから使う場合：Python 3.11 以降、または Unity
 
 # Installation
 
@@ -118,6 +120,15 @@ ZED Mini ステレオカメラを3軸（ヨー・ピッチ・ロール）で動�
 
 **Input source** は、**Enable servo** が **Off** のときだけ切り替えてください。On にすると、ヘッドはすぐに目標の向きへ動きます。
 
+## Python や Unity から動かす
+
+TouchDesigner を使わずに、自分のプログラムからヘッドを動かせます。使い方は、それぞれの説明書を見てください。
+
+| 使うもの | 説明書 | 内容 |
+|---|---|---|
+| Python | [`api/python`](api/python/README.ja.md) | 角度を読み、ヘッドを動かすパッケージ |
+| Unity | [`api/unity`](api/unity/README.ja.md) | オブジェクトやヘッドセットの回転を追いかけるスクリプト |
+
 # Description
 
 ## フォルダの内容
@@ -127,6 +138,8 @@ ZED Mini ステレオカメラを3軸（ヨー・ピッチ・ロール）で動�
 | [`3d-model`](3d-model/README.ja.md) | STL ファイル、ネジの一覧、組み立て方 |
 | [`bus-servo-tool`](bus-servo-tool/README.md) | サーボを設定する Windows 用のプログラム |
 | `td` | TouchDesigner のサンプル |
+| [`api/python`](api/python/README.ja.md) | Python 用のパッケージ |
+| [`api/unity`](api/unity/README.ja.md) | Unity 用のスクリプト |
 
 ## サンプルの設定
 
@@ -160,6 +173,7 @@ ZED Mini ステレオカメラを3軸（ヨー・ピッチ・ロール）で動�
 # Versions
 
 - 1.0.0: 初期公開版
+- 1.1.0: Python 用のパッケージと Unity 用のスクリプトを追加
 
 # Author
 

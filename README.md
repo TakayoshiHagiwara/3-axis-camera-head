@@ -8,6 +8,10 @@
 
 A 3D-printed head that turns a ZED Mini stereo camera around three axes (yaw, pitch and roll), so that the camera can follow the head movement of a person wearing a Meta Quest headset.
 
+![The assembled head](images/head_overview.png)
+
+P1 to P6 are the printed parts listed in [`3d-model`](3d-model/README.md). The colors only tell the parts apart. Screws, cables, the adapter board and the tripod are not shown.
+
 # Table Of Contents
 
 <details>

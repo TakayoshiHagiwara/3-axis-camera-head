@@ -70,3 +70,19 @@ In step 3, tighten the horn screws of P3 before you go on. They cannot be
 reached once the roll servo is in place.
 
 Disconnect the power while you assemble the head or connect the cables.
+
+The figures show where the screws and cables go. The colors only tell the
+parts apart. The four M3×6 screws that join P1 to the roll servo are
+hidden behind the camera. The cable paths are only an example.
+
+Front:
+
+![Front view with the screws and cables](../images/head_front.png)
+
+Back:
+
+![Back view with the screws and cables](../images/head_rear.png)
+
+Bottom:
+
+![Bottom view with the screws and cables](../images/head_below.png)

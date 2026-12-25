@@ -8,6 +8,10 @@
 
 ZED Mini ステレオカメラを3軸（ヨー・ピッチ・ロール）で動かす、3Dプリント製のヘッドです。Meta Quest をかぶった人の頭の動きに合わせて、カメラの向きを変えられます。
 
+![組み立てたヘッド](images/head_overview.png)
+
+P1〜P6 は、[`3d-model`](3d-model/README.ja.md) にある印刷する部品です。色は部品を見分けるためのものです。ネジ、ケーブル、基板、三脚は描いていません。
+
 # Table Of Contents
 
 <details>
